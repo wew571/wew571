@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi there , I'm Huy👋
 
-<!--
-**wew571/wew571** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A passionate developer with AI include LLM , SLM 
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🎯 I'm currently focusing on **Data Science and Machine Learning**
+- 🤖 Interested in **AI, Machine Learning**
+- 📈 My goal is to become an **AI Engineer**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Contact Me
+- 📧 Email: huy1872006k@gmail.com
+- 🌐 GitHub: https://github.com/wew571
+
